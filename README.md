@@ -8,13 +8,13 @@ Atualmente cursando **Análise e Desenvolvimento de Sistemas (ADS) pela PUCRS On
 
 ## Projeto principal — dwya.lat
 
-[![Página inicial do dwya.lat](https://raw.githubusercontent.com/killxnov/dwya/main/docs/home.png)](https://dwya.lat)
+[![Perfil de demonstração do dwya.lat](https://raw.githubusercontent.com/killxnov/portfolio/main/public/images/projects/dwya-demo.webp)](https://dwya.lat)
 
 **[dwya.lat](https://dwya.lat)** é meu principal projeto autoral, uma plataforma de identidade digital com perfis públicos por username, área autenticada de edição, links personalizáveis, armazenamento de imagens e publicação de alterações.
 
 Trabalho com React, Vite, Node.js, Express, Supabase Auth, PostgreSQL, Storage e Vercel. O projeto inclui validação, testes e documentação da arquitetura.
 
-[Repositório e documentação](https://github.com/killxnov/dwya) · [Case](https://dwyaport.vercel.app/insights/dwya)
+[Repositório e documentação](https://github.com/killxnov/dwya) · [Case](https://dwyaport.vercel.app/insights/dwya) · [Demonstração do fluxo de edição (GIF)](https://github.com/killxnov/dwya/blob/main/docs/demonstracao.gif)
 
 ## Projetos
 
@@ -28,6 +28,10 @@ Trabalho com React, Vite, Node.js, Express, Supabase Auth, PostgreSQL, Storage e
 | [Maranata Auto Center](https://github.com/killxnov/Maranata-Auto-Center) | Estudo | Site institucional responsivo para oficina automotiva. |
 | [Rotelli Massas](https://github.com/killxnov/rotelli-massas) | Estudo | Catálogo, carrinho persistente e encaminhamento de pedidos ao WhatsApp. |
 | [Cafeteria](https://github.com/killxnov/cafeteria) | Estudo | Landing page com identidade visual e navegação responsiva. |
+
+## Demonstrações
+
+[Demonstração do dwya](https://dwyaport.vercel.app/insights/dwya) · [RBM](https://dwyaport.vercel.app/insights/rbm-saneamento) · [NeroLeague](https://dwyaport.vercel.app/insights/neroleague) · [XSM](https://dwyaport.vercel.app/insights/xsm) · [Maranata](https://dwyaport.vercel.app/insights/maranata-auto-center) · [Rotelli](https://dwyaport.vercel.app/insights/rotelli-massas) · [Cafeteria](https://dwyaport.vercel.app/insights/cafeteria)
 
 ## Tecnologias e ferramentas
 
